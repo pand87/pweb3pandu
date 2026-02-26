@@ -1,0 +1,153 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI';
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+transition:0.4s;
+z-index:1000;
+}
+
+nav.scrolled{
+background:rgba(0,0,0,0.8);
+backdrop-filter:blur(10px);
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00f7ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 80px;
+background:linear-gradient(-45deg,#1e3c72,#2a5298,#16222a,#3a6073);
+background-size:400% 400%;
+animation:gradient 12s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.hero-left{
+max-width:50%;
+}
+
+.hero-left span{
+color:#00f7ff;
+}
+
+.hero-buttons{
+margin-top:20px;
+display:flex;
+gap:20px;
+}
+
+.btn-primary{
+background:#00f7ff;
+color:black;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+}
+
+.btn-outline{
+border:2px solid #00f7ff;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+color:#00f7ff;
+}
+
+.hero-right img{
+width:320px;
+border-radius:50%;
+border:5px solid #00f7ff;
+box-shadow:0 0 40px #00f7ff;
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-15px)}
+}
+
+.section{
+padding:120px 80px;
+text-align:center;
+}
+
+.dark-section{
+background:#111827;
+}
+
+.portfolio-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+background:#1e293b;
+border-radius:15px;
+overflow:hidden;
+transition:0.4s;
+}
+
+.card img{
+width:400px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.social{
+font-size:30px;
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:30px;
+}
+
+.social a{
+color:white;
+transition:0.3s;
+}
+
+.social a:hover{
+color:#00f7ff;
+}
